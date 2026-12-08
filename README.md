@@ -3,11 +3,9 @@
 A full-stack MERN application designed to simplify billing operations for small businesses. It helps manage products, customers, business details, and GST invoices through an easy-to-use interface.
 
 ## About the Project
-Smart GST Billing System is a web-based billing application that helps small businesses manage their daily billing activities. It provides product and customer management, automatic GST calculations, invoice generation, and PDF invoice downloads.
+The Smart GST Billing System is a web application that helps small businesses manage products, customers, and invoices. It also calculates GST automatically and generates invoices, making the billing process easier and more efficient.
 
-The application uses JWT authentication to protect user accounts and MongoDB to store business data.
-
-## Features:
+## Features
 - User Registration and Login
 - Secure JWT Authentication
 - Dashboard with Sales Statistics
@@ -74,6 +72,7 @@ smart-gst-billing-system/
 ```
 
 ## Installation and Setup
+
 ### 1. Clone the Repository
 
 ```bash
@@ -147,12 +146,16 @@ The application supports:
 GST is calculated automatically based on the selected product's GST rate and transaction type.
 
 ## Future Improvements
-- Online Payment Integration
+- Responsive React frontend
+- PDF Invoice Download
+- Dashboard with Sales Reports
+- Payment Tracking
 - Advanced GST Reports
 - Cloud Deployment
 - Enhanced Reporting and Analytics
 
 ## Author
+
 **Rahul**
 
 GitHub: [Rahul241407](https://github.com/Rahul241407)

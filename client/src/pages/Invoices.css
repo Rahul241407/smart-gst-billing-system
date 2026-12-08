@@ -1,0 +1,175 @@
+
+.invoice-container {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f6fa;
+}
+
+.invoice-container h1 {
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.invoice-container > p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.invoice-section {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.invoice-section h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.invoice-section h3 {
+  margin: 20px 0 10px;
+}
+
+.invoice-section select,
+.invoice-section input {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  min-width: 200px;
+}
+
+.invoice-section select:focus,
+.invoice-section input:focus {
+  border-color: #2563eb;
+}
+
+.invoice-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  padding: 15px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.invoice-item span {
+  color: #475569;
+  font-weight: 500;
+}
+
+.invoice-container button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.invoice-container button:hover {
+  background: #1d4ed8;
+}
+
+.invoice-container button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.invoice-item button {
+  background: #dc2626;
+}
+
+.invoice-item button:hover {
+  background: #b91c1c;
+}
+
+.invoice-section:last-of-type p {
+  margin: 12px 0;
+  color: #475569;
+}
+
+.invoice-section:last-of-type h2:last-child {
+  color: #15803d;
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .invoice-container {
+    padding: 15px;
+  }
+
+  .invoice-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .invoice-item select,
+  .invoice-item input {
+    width: 100%;
+  }
+}
+
+/* Professional GST Invoice */
+
+#invoice-pdf {
+  background: white;
+  padding: 35px;
+  color: #1e293b;
+  border: 1px solid #e2e8f0;
+}
+
+#invoice-pdf > h1 {
+  text-align: center;
+  color: #1d4ed8;
+  margin-bottom: 8px;
+}
+
+#invoice-pdf > h1,
+#invoice-pdf > h2,
+#invoice-pdf > p {
+  text-align: center;
+}
+
+#invoice-pdf hr {
+  border: 1px solid #cbd5e1;
+  margin: 20px 0;
+}
+
+#invoice-pdf table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 12px;
+}
+
+#invoice-pdf th,
+#invoice-pdf td {
+  border: 1px solid #cbd5e1;
+  padding: 10px 6px;
+  text-align: center;
+}
+
+#invoice-pdf th {
+  background: #eaf0ff;
+  color: #1e293b;
+}
+
+.invoice-totals {
+  text-align: right;
+  margin-top: 25px;
+}
+
+.invoice-totals p {
+  margin: 10px 0;
+}
+
+.invoice-totals h2 {
+  color: #15803d;
+  margin-top: 20px;
+}

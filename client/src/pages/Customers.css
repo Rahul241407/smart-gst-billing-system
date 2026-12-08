@@ -1,0 +1,72 @@
+
+.customers-container {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f5f6fa;
+}
+
+.customers-container h1 {
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.customers-container h2 {
+  margin: 25px 0 15px;
+}
+
+.customer-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+.customer-form input,
+.customer-form textarea {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.customer-form textarea {
+  min-height: 45px;
+}
+
+.customer-form button,
+.customers-table button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+}
+
+.customers-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.customers-table th,
+.customers-table td {
+  padding: 13px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.customers-table th {
+  background: #eef2ff;
+}
+
+.customers-table button {
+  margin-right: 6px;
+}
+
+.customers-table button:last-child {
+  background: #dc2626;
+}
