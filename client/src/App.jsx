@@ -13,6 +13,8 @@ import Products from "./pages/Products";
 import Customers from "./pages/Customers";
 import Invoice from "./pages/Invoices";
 import BusinessSettings from "./pages/BusinessSettings";
+import ForgotPassword from "./pages/ForgotPassword";
+import ResetPassword from "./pages/ResetPassword";
 
 function App() {
   return (
@@ -25,6 +27,16 @@ function App() {
         <Route path="/register" element={<Register />} />
 
         <Route
+          path="/forgot-password"
+          element={<ForgotPassword />}
+        />
+
+        <Route
+          path="/reset-password"
+          element={<ResetPassword />}
+        />
+
+        <Route
           path="/dashboard"
           element={
             localStorage.getItem("token")
@@ -32,6 +44,7 @@ function App() {
               : <Navigate to="/login" />
           }
         />
+
         <Route
           path="/products"
           element={
@@ -40,6 +53,7 @@ function App() {
               : <Navigate to="/login" />
           }
         />
+
         <Route
           path="/customers"
           element={
@@ -48,6 +62,7 @@ function App() {
               : <Navigate to="/login" />
           }
         />
+
         <Route
           path="/invoices"
           element={
@@ -56,6 +71,7 @@ function App() {
               : <Navigate to="/login" />
           }
         />
+
         <Route
           path="/business-settings"
           element={

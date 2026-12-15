@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import API from "../services/api";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 
 function Login() {
   const navigate = useNavigate();
@@ -26,11 +26,9 @@ function Login() {
     try {
       const response = await API.post("/auth/login", formData);
 
-      // Save token and user first
       localStorage.setItem("token", response.data.token);
       localStorage.setItem("user", JSON.stringify(response.data.user));
 
-      // Navigate after successful login
       navigate("/dashboard");
 
     } catch (error) {
@@ -63,6 +61,12 @@ function Login() {
           onChange={handleChange}
           required
         />
+
+        <div style={{ textAlign: "right", marginBottom: "15px" }}>
+          <Link to="/forgot-password">
+            Forgot Password?
+          </Link>
+        </div>
 
         <button type="submit">Login</button>
       </form>

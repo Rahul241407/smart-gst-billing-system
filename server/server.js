@@ -17,8 +17,13 @@ const app = express();
 
 app.use(helmet());
 
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://smart-gst-billing-system.vercel.app"
+];
+
 app.use(cors({
-  origin: process.env.CLIENT_URL
+  origin: allowedOrigins
 }));
 
 app.use(express.json());
